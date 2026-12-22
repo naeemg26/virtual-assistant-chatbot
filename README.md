@@ -151,4 +151,5 @@ If speech recognition is unavailable, the app automatically disables the mic but
 
 ## License
 
-Add a license (e.g., MIT) before publishing if you plan to share/reuse the project publicly.
+
+MIT — see [LICENSE](LICENSE).
